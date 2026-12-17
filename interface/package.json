@@ -16,7 +16,7 @@
     "web3modal": "^1.9.9"
   },
   "devDependencies": {
-    "eslint": "8.24.0",
-    "eslint-config-next": "12.3.1"
+    "eslint": "10.16.0",
+    "eslint-config-next": "16.5.1"
   }
 }
